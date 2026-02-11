@@ -1,0 +1,1 @@
+Worked on the firewall, and set up a website to test out, then restricted/allowed on firewall inbound/outbound rules, then set up RDP users they can use. how to set up access, and blocking access.
